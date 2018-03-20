@@ -5,8 +5,7 @@ If the server has established a web server and WebStart (jnlp) file, each client
 
 Because the application is self-signed, you will need to add the server to your Java whitelist. Also, when you start the program, there will be a security warning. You need to check "I accept the risk and want to run this application."
 
-
-
+![Java Security Dialog](images/Security.png)
 
 If the server has not established a web server, each client will need to download MegaCiv_Client.jar. The jar can then be run one of two ways.
 

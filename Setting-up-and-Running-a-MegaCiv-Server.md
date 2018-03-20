@@ -32,6 +32,7 @@ Fourth, edit the MegaCiv_Client.jnlp, replacing 'www.example.com' with your host
 # Running the MegaCiv Server
 There are two methods to run the server. First, you can run it from a command line/console directly:
 > java -jar MegaCiv_Server.jar <hostname> <port>
+
 (java needs to be in your PATH)
 
 Alternatively, if jar files are registered to java, you can simply double-click MegaCiv_server.jar to run the jar. If you use this method (or fail to provide them on the command line), a dialog will open to set the hostname and port number. Also, if you do not use a command line, a window will appear to display output and the server will quit when you close the window.

@@ -31,7 +31,7 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 Almost every control you need for a game is found on the AST tab in the client. This tab shows the AST table much like on the physical version, with block filling in as AST advances, and also shows the census, cities, advancements, and current VP for each civilization. There are also a number of controls used to update the game state; we will go over each of these.
 ![AST Tab](images/AST_tab.png)
 ### AST
-The AST area displays AST advancement by coloring in blocks as AST steps are achieved and showing the points earned. A ![Red X](images/x.jpg) designates the next AST step for which the requirements are not currently met. Mousing over any box brings up a tooltip that displays the age for that box and all of the requirements, along with whether they are met of not:
+The AST area displays AST advancement by coloring in blocks as AST steps are achieved and showing the points earned. A ![Red X](images/x.png) designates the next AST step for which the requirements are not currently met. Mousing over any box brings up a tooltip that displays the age for that box and all of the requirements, along with whether they are met of not:
 ![AST Tooltip](images/AST_table_tooltip.png)
 
 ### Sorting the Table

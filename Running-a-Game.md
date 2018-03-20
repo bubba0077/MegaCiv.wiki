@@ -14,7 +14,7 @@ When you login for the first time on a computer, you will be asked to provide a 
    ![New Game Dialog](images/New_Game_Dialog.png)
 
     * Number of civilizations
-    * Region (West or East, if 9 civilizations or fewer)
+    * Region (if 9 civilizations or fewer, West or East)
     * Difficulty (Basic or Expert)
   
    If you want to play with a custom set of civilizations, you can toggle the "Custom Setup" button and choose specific civilizations. Otherwise, you will use the standard civilizations for the player count and region.
@@ -27,7 +27,7 @@ When you login for the first time on a computer, you will be asked to provide a 
 Once you are satisfied with all of the game settings, hit OK and the game will start.
 
 
-##AST Tab
+## AST Tab
 Almost every control you need for a game is found on the AST tab in the client. This tab shows the AST table much like on the physical version, with block filling in as AST advances, and also shows the census, cities, advancements, and current VP for each civilization. There are also a number of controls used to update the game state; we will go over each of these.
 ![AST Tab](images/AST_tab.png)
 ### AST
@@ -78,5 +78,13 @@ The table can be sorted by clicking the header row on any of the columns listed 
     * Click the "Advance AST" button. This will display the requirements to advance for each civilization. Based on the current advances and city count (which we updated after (11)), civilizations eligible to advance will automatically be checked. Click OK to confirm and advance the AST, increment turn counter, and reset the Buy buttons. If playing the "Advanced" AST table, a "regress" button will also be shown and be checked if applicable.
     * Late in the game, you may want to briefly sort by Victory Points so everyone has an idea of who is winning and where they stand.
 
+## Other actions
+### Retire a player
+If a player needs to leave the game early, you can remove the player from the list by clicking the Game menu and choosing "Retire a Player". This will permanently remove the player and cannot be undone.
 
+### Fixing problems
+There are a couple of mechanisms to correct a civilization's data if there is an error:
+
+   * The current round advance purchases can be undone by right-clicking on the civilization and choosing "Undo Purchase" [this mechanism is mentioned above].
+   * For more serious problems, right-click on the civilization and choosing "Edit". This will bring up an edit dialog where nearly everything about a civilization can be altered.
 

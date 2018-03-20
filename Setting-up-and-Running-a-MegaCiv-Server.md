@@ -1,8 +1,8 @@
 # Setting up a Server
 There are three paradigms for running a MegaCiv server:
-* [Server with a local client](#Server-with-a-local-client)
-* [Server with multiple clients without web server](#Server-with-multiple-clients-without-web-server)
-* [Server with multiple clients with web server](#Server-with-multiple-clients-with-web-server)
+* [Server with a local client](Setting-up-and-Running-a-MegaCiv-Server#Server-with-a-local-client)
+* [Server with multiple clients without web server](Setting-up-and-Running-a-MegaCiv-Server#Server-with-multiple-clients-without-web-server)
+* [Server with multiple clients with web server](Setting-up-and-Running-a-MegaCiv-Server#Server-with-multiple-clients-with-web-server)
 
 Before you proceed, you should decide which 'port number' to use to run the client. I use 1100, but any number not already used by another service is fine (most four- or five-digit numbers are fine). You will also need a hostname, which depends on the method you are using.
 

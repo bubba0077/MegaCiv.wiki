@@ -1,9 +1,9 @@
-#Setting Up to Run a Game
+# Setting Up to Run a Game
 While the MegaCiv software is flexible, the recommended configuration is to have one "main" client computer with at least two displays, one of which is a big-screen display located where everyone can see it during play. This computer will be used for updating status information (census, city count, etc.) and coordinating phases by displaying the order via sorting the AST. Additional computers primarily serve as additional locations for players to purchase technological advancements during the acquisition phase, and can also be used by players to inquire about game status (requirements, advancements owned, etc.).
 
 When you login for the first time on a computer, you will be asked to provide a user name. Currently this is used by the server log to explain which client sent which commands, but otherwise is of no importance.
 
-#Running a Game
+# Running a Game
 ## Start a Game
 1. In the "Game" menu, choose "New Game"
 

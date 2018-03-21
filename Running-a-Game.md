@@ -28,7 +28,7 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 
 ## Game Control by Phase
 1. Tax collection
-    * [Reset AST table sort to AST](AST-tab#Sorting-the-Table).
+    * [Reset AST table sort to AST](AST-tab#sorting-the-table).
 2. Population expansion
     * After expansion, use the "Take Census" button to take the census. This can safely be skipped for the first couple censuses until civilizations have a different population.
     

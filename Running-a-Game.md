@@ -91,9 +91,20 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 ### Retire a player
 If a player needs to leave the game early, you can remove the player from the list by clicking the Game menu and choosing "Retire a Player". This will permanently remove the player and cannot be undone.
 
+![Retire menu](images/Retire_Menu.png)
+
+![Retire dialog](images/Retire_Dialog.png)
+
+![Retire confirmation dialog](images/Retire_Confirm.png)
+
 ### Fixing problems
 There are a couple of mechanisms to correct a civilization's data if there is an error:
 
    * The current round advance purchases can be undone by right-clicking on the civilization and choosing "Undo Purchase" [this mechanism is mentioned above].
    * For more serious problems, right-click on the civilization and choosing "Edit". This will bring up an edit dialog where nearly everything about a civilization can be altered.
+   
+   ![Edit menu option](images/Edit_Menu.png)
+   
+   ![Edit dialog](images/Edit_Dialog.png)
+   
 

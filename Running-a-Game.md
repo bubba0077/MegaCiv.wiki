@@ -1,5 +1,5 @@
 # Setting Up to Run a Game
-While the MegaCiv software is flexible, the recommended configuration is to have one "main" client computer with at least two displays, one of which is a big-screen display located where everyone can see it during play. This computer will be used for updating status information (census, city count, etc.) and coordinating phases by displaying the order via sorting the AST. Additional computers primarily serve as additional locations for players to purchase technological advancements during the acquisition phase, and can also be used by players to inquire about game status (requirements, advancements owned, etc.).
+While the MegaCiv software is flexible, the recommended configuration is to have one "main" client computer with at least two displays, one of which is a big-screen display located where everyone can see it during play. The main computer will be used for updating status information (census, city count, etc.) and coordinating phases by displaying the order via sorting the AST. Additional computers primarily serve as additional locations for players to purchase technological advancements during the acquisition phase, and can also be used by players to inquire about game status (requirements, advancements owned, etc.).
 
 When you login for the first time on a computer, you will be asked to provide a user name. Currently this is used by the server log to explain which client sent which commands, but otherwise is of no importance.
 
@@ -26,26 +26,9 @@ When you login for the first time on a computer, you will be asked to provide a 
 
 Once you are satisfied with all of the game settings, hit OK and the game will start.
 
-
-## AST Tab
-Almost every control you need for a game is found on the AST tab in the client. This tab shows the AST table much like on the physical version, with block filling in as AST advances, and also shows the census, cities, advancements, and current VP for each civilization. There are also a number of controls used to update the game state; we will go over each of these.
-![AST Tab](images/AST_tab.png)
-### AST
-The AST area displays AST advancement by coloring in blocks as AST steps are achieved and showing the points earned. A ![Red X](images/x.png) designates the next AST step for which the requirements are not currently met. Mousing over any box brings up a tooltip that displays the age for that box and all of the requirements, along with whether they are met of not:
-![AST Tooltip](images/AST_table_tooltip.png)
-
-### Sorting the Table
-The table can be sorted by clicking the header row on any of the columns listed below. Clicking a second time will reverse the order.
-* Clicking the Civilization column will sort by AST (identical to how they are displayed on the AST table included in the game)
-* Clicking the Pop(ulation) column will sort by population. Sort descending for movement order.
-* Clicking the Cities tab sorts by number of cities. Sort descending for trade card acquisition order.
-* Clicking the VP column sorts by current victory points. Useful near the end to see who is "winning".
-* Clicking above the first column on the AST track sorts by AST-position. Sort descending for special ability order.
-
 ## Game Control by Phase
-
 1. Tax collection
-    * Reset AST table sort to AST.
+    * [Reset AST table sort to AST](AST-tab#Sorting-the-Table).
 2. Population expansion
     * After expansion, use the "Take Census" button to take the census. This can safely be skipped for the first couple censuses until civilizations have a different population.
 3. Movement

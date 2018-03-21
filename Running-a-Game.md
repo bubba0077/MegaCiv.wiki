@@ -35,6 +35,8 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
     ![Census dialog](images/Census.png)
 3. Movement
     * Sort AST table by descending population for movement order. (The Military advance is applied correctly so those civilizations are shown at the bottom of the list.)
+    
+    ![Table sorted by population](images/Pop_Sort.png)
 4. Resolve conflicts
 5. City construction
     * After city construction, use the "Update Cities" button to update everyone's number of cities.
@@ -42,6 +44,8 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
     ![City dialog](images/Cities.png)
 6. Trade card acquisition
     * Sort AST table by ascending city count. distribute trade cards in the order shown. Then each civilization gets the option to purchase additional cards in the same order.
+    
+    ![Table sorted by cities](images/City_Sort.png)
 7. Trade
     * Set the time limit for the trade session by clicking the "Set" button next to the timer. We use a number of minutes equal to the highest city count (plus one when playing with both East and West).
     
@@ -62,6 +66,8 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 10. Special Abilities
     * If you switched the large display to the Trade tab, switch it back to the AST table.
     * Sort AST table by AST-position if multiple civilizations have special abilities to use.
+    
+    ![Table sorted by AST position](images/AST_Position_Sort.png)
 11. Remove surplus population
     * After city support is checked, use the "Update Cities" button to update everyone's number of cities.
 12. Civilization Advances Acquisition
@@ -70,7 +76,7 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
     
     ![Buy button](images/Buy_Button.png)
     
-    * The buy screen displays the base cost as well as the current cost for all advances based on all previous purchases and starting credits. Discounts when purchasing advances with Library or Anatomy are applied as well.
+    * The [buy dialog](Buy-Dialog) displays the base cost as well as the current cost for all advances based on all previous purchases and starting credits. Discounts when purchasing advances with Library or Anatomy are applied as well.
     
     ![Buy dialog](images/Buy_Dialog.png)
     
@@ -81,11 +87,13 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
     * Although this part is technically done in AST-position order, it is usually best to allow players to purchase advances simultaneously (using multiple computers, if available). If a player purchases an advance that impacts someone later in order such that they want to make a change, they can undo their purchase by right-clicking on their civilization name and choosing "Undo Purchase".
     
     ![Undo buy menu option](images/Buy_Undo.png)
+    
 13. AST Alteration
     * Click the "Advance AST" button. This will display the requirements to advance for each civilization. Based on the current advances and city count (which we updated after (11)), civilizations eligible to advance will automatically be checked. Click OK to confirm and advance the AST, increment turn counter, and reset the Buy buttons. If playing the "Advanced" AST table, a "regress" button will also be shown and be checked if applicable.
     
     ![Advance AST dialog](images/Advance.png)
     * Late in the game, you may want to briefly sort by Victory Points so everyone has an idea of who is winning and where they stand.
+    ![Table sorted by VP](images/VP_Sort.png)
 
 ## Other actions
 ### Retire a player

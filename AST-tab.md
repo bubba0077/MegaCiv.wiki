@@ -5,7 +5,7 @@ Almost every control you need for a game is found on the AST tab in the client. 
 # Information
 ## AST
 The AST area displays AST advancement by coloring in blocks as AST steps are achieved and showing the points earned. A ![Red X](images/x.png) designates the next AST step for which the requirements are not currently met. Mousing over any box brings up a tooltip that displays the age for that box and all of the requirements, along with whether they are met of not:
-![AST Tooltip](images/AST_table_tooltip.png)
+![AST Tooltip](images/AST_Table_Tooltip.png)
 
 Clicking on the header of the first AST column will sort by <i>AST Position</i>.
 
@@ -21,13 +21,13 @@ Clicking on the header of this column will sort by <i>number of cities</i>.
 
 ## Adv(ancements)
 This column displays the total number of technological advancements the civilization has. If you mouseover the value, a tooltip appears showing the breakdown between the tiers (1/3/6 VP).
-![Advancement tooltip](Advanace_Tooltip.png)
+![Advancement tooltip](images/Advanace_Tooltip.png)
 
 Clicking on the header of this column has no effect.
 
 ## VP (Victory Points)
 This column displays the total number of victory points the civilization currently has. If you mouseover the value, a tooltip appears showing the source of the points (AST/Advancements/Cities).
-![VP tooltip](VP_Tooltip.png)
+![VP tooltip](images/VP_Tooltip.png)
 
 Clicking on the header of this column will sort by <i>victory points</i>.
 
@@ -35,17 +35,21 @@ Clicking on the header of this column will sort by <i>victory points</i>.
 Displays the current turn number.
 
 # Sorting the Table
-The table can be sorted by clicking the header row on any of the columns listed below (descending order). Clicking an already sorted column will reverse the order between descending and ascending.
-* Clicking the Civilization column will sort by AST (identical to how they are displayed on the AST table included in the game) [Phase 2]
-![AST sorted by AST](AST_Sort.png)
-* Clicking the Pop(ulation) column will sort by population. Sort descending for movement order. Civilizations with Military (allowed to move last) will automatically be sorted to the bottom. [Phase 3]
-![AST sorted by Population (Descending)](Pop_Sort.png)
-* Clicking the Cities tab sorts by number of cities. Sort descending for trade card acquisition order. [Phase 6]
-![AST sorted by number of cities  (Ascending)](City_Sort.png)
-* Clicking the VP column sorts by current victory points. Useful near the end to see who is "winning".
-![AST sorted by victory points](VP_Sort.png)
-* Clicking above the first column on the AST track sorts by AST-position. Sort descending for special ability order. [Phase 10]
-![AST sorted by AST-position](AST_Position_Sort.png)
+The table can be sorted by clicking the header row on most of the columns (descending order). Clicking an already sorted column will toggle the order between descending and ascending. The column and direction of the sort is indicated by a colored triangle. 
+## Sort by AST [Phase 2 (Descending)] (default)
+Click the header of the "Civilization (Player)" column
+## Sort by Population [Phase 3 (Descending)]
+Click the header of the "Pop" column. Civilizations with Military (allowed to move last) will automatically be sorted to the bottom.
+![AST sorted by Population (Descending)](images/Pop_Sort.png)
+## Sort by Number of Cities [Phase 6 (Ascending)]
+Click the header of the "Cities" column.
+![AST sorted by number of cities  (Ascending)](images/City_Sort.png)
+## Sort by Victory Points
+Click the header of the "VP" column. Useful near the end to see who is "winning".
+![AST sorted by victory points](images/VP_Sort.png)
+## Sort by AST-Position [Phase 10 (Descending)]
+Click the header of the first column on the AST track.
+![AST sorted by AST-position](images/AST_Position_Sort.png)
 
 # Controls
 ## Take Census [End phase 2]
@@ -71,7 +75,7 @@ Opens the [purchase dialog](Buy-Dialog.md) for the civilization to purchase tech
 
 ## Context Menu
 Right-clicking on any civilization name opens up a context menu offering additional, lesser-used commands.
-[Civilization context menu](Context_Menu.png)
+[Civilization context menu](images/Context_Menu.png)
 ### View
 Switches active tab to this civilization's [information tab](Information-Tab) (opens the tab, if necessary).
 ### Edit

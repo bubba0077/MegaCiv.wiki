@@ -27,26 +27,26 @@ When you login for the first time on a computer, you will be asked to provide a 
 Once you are satisfied with all of the game settings, hit OK and the game will start.
 
 ## Game Control by Phase
-1. Tax collection
+### 1. Tax collection
     * [Reset AST table sort to AST](AST-tab#sorting-the-table).
-2. Population expansion
+### 2. Population expansion
     * After expansion, use the "Take Census" button to take the census. This can safely be skipped for the first couple censuses until civilizations have a different population.
     
     ![Census dialog](images/Census.png)
-3. Movement
+### 3. Movement
     * Sort AST table by descending population for movement order. (The Military advance is applied correctly so those civilizations are shown at the bottom of the list.)
     
     ![Table sorted by population](images/Pop_Sort.png)
-4. Resolve conflicts
-5. City construction
+### 4. Resolve conflicts
+### 5. City construction
     * After city construction, use the "Update Cities" button to update everyone's number of cities.
     
     ![City dialog](images/Cities.png)
-6. Trade card acquisition
+### 6. Trade card acquisition
     * Sort AST table by ascending city count. distribute trade cards in the order shown. Then each civilization gets the option to purchase additional cards in the same order.
     
     ![Table sorted by cities](images/City_Sort.png)
-7. Trade
+### 7. Trade
     * Set the time limit for the trade session by clicking the "Set" button next to the timer. We use a number of minutes equal to the highest city count (plus one when playing with both East and West).
     
     ![Clock set dialog](images/Clock_Set.png)
@@ -56,21 +56,21 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
     * When everyone is ready, click the "Run" button to start the timer. Timer will give a warning beep with one minute remaining, 15 seconds, and each second from 5 to 1.
     
     ![Clock](images/Clock_Run.png)
-8. Calamity Selection
-9. Calamity Resolution
+### 8. Calamity Selection
+### 9. Calamity Resolution
     * If someone suffers the Level-9 Regression calamity, right-click on their civilization and choose "Regress".
     
     ![Civilization context menu](images/Regress_Menu.png)
     
     ![Confirm regression dialog](images/Regress_Confirm.png)
-10. Special Abilities
+### 10. Special Abilities
     * If you switched the large display to the Trade tab, switch it back to the AST table.
     * Sort AST table by AST-position if multiple civilizations have special abilities to use.
     
     ![Table sorted by AST position](images/AST_Position_Sort.png)
-11. Remove surplus population
+### 11. Remove surplus population
     * After city support is checked, use the "Update Cities" button to update everyone's number of cities.
-12. Civilization Advances Acquisition
+### 12. Civilization Advances Acquisition
     * Sort the AST table by descending AST-position order.
     * Each player chooses which advances they wish to purchase and enters it into the computer by clicking the "Buy" button next to their civilization.
     
@@ -88,7 +88,7 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
     
     ![Undo buy menu option](images/Buy_Undo.png)
     
-13. AST Alteration
+### 13. AST Alteration
     * Click the "Advance AST" button. This will display the requirements to advance for each civilization. Based on the current advances and city count (which we updated after (11)), civilizations eligible to advance will automatically be checked. Click OK to confirm and advance the AST, increment turn counter, and reset the Buy buttons. If playing the "Advanced" AST table, a "regress" button will also be shown and be checked if applicable.
     
     ![Advance AST dialog](images/Advance.png)

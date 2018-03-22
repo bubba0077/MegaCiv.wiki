@@ -75,7 +75,7 @@ Opens the [purchase dialog](Buy-Dialog.md) for the civilization to purchase tech
 
 ## Context Menu
 Right-clicking on any civilization name opens up a context menu offering additional, lesser-used commands.
-[Civilization context menu](images/Context_Menu.png)
+![Civilization context menu](images/Context_Menu.png)
 ### View
 Switches active tab to this civilization's [information tab](Information-Tab) (opens the tab, if necessary).
 ### Edit

@@ -52,32 +52,27 @@ Click the header of the first column on the AST track.
 ![AST sorted by AST-position](images/AST_Position_Sort.png)
 
 # Controls
-## Take Census [End phase 2]
+![AST with controls numbered](images/AST_Controls.png)
+## Take Census (1) [End phase 2]
 Creates a dialog to update civilization population.
-
-## Update Cities [End phase 5 & 11]
+## Update Cities (2) [End phase 5 & 11]
 Creates a dialog to update the number of cities.
-
-## Advance AST [Phase 13]
+## Advance AST (3) [Phase 13]
 Creates a dialog to confirm AST advancement and proceed to the next turn. <i>This cannot be undone.</i> Requirements for each civilization are shown, along with whether they meet each. In an expert game, there is also a checkbox to regress the civilization if they have no cities.
-
-## Timer (Set/Reset/Run/Stop) [Phase 7]
+## Timer (Set/Reset/Run/Stop) (4) [Phase 7]
 Set and run the trade timer. The timer is synchronized between all clients. Timer will beep when 1 minute remains, 15 seconds remain, and each second from 5 to 1, with a series of beeps when time expires.
 * Set: Set the length of the timer and reset
 * Reset: Stop the timer if it is running and reset the time remaining
 * Run: Start the timer counting down (shows when timer is stopped)
 * Stop: Stop the timer but don't reset (shows when timer is running)
-
 The same timer appears on the [Trade tab](Trade-Tab)
-
-## Buy [Phase 12]
+## Buy (5) [Phase 12]
 Opens the [purchase dialog](Buy-Dialog.md) for the civilization to purchase technologies. Once a civilization has submitted a purchase for this turn, their button will be inactive.
-
-## Context Menu
+## Context Menu (6)
 Right-clicking on any civilization name opens up a context menu offering additional, lesser-used commands.
 ![Civilization context menu](images/Context_Menu.png)
 ### View
-Switches active tab to this civilization's [information tab](Information-Tab) (opens the tab, if necessary).
+Switches active tab to this civilization's [information tab](Civilization-Information-Tab) (opens the tab, if necessary).
 ### Edit
 Opens up an [edit dialog](Edit-Dialog) for this civilization, allowing you to modify anything about the civilization.
 ### Regress

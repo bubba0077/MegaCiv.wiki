@@ -25,11 +25,11 @@ This method takes a the most setup up front, but is most flexible and easiest fo
 
 First you will need to install and run (or already be running) a web server (e.g., Apache). I will not provide instructions here, but the internet has plenty of guides for setting up a personal web server.
 
-Second, place the MegaCiv_Client.jar and MegaCiv_Client.jnlp in a directory named megaciv in your web server html directory.
+Second, place the MegaCiv\_Client.jar and MegaCiv\_Client.jnlp in a directory named megaciv in your web server html directory.
 
 Third, determine your hostname and forward ports in the same manner as [Server with multiple clients without web server](#server-with-multiple-clients-without-web-server)
 
-Fourth, edit the MegaCiv_Client.jnlp, replacing 'www.example.com' with your hostname and '1100' with your port number (if different).
+Fourth, edit the MegaCiv\_Client.jnlp, replacing 'www.example.com' with your hostname and '1099' with your port number (if different).
 
 # Running the MegaCiv Server
 There are two methods to run the server. First, you can run it from a command line/console directly:

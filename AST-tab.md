@@ -1,6 +1,6 @@
 # Description
 Almost every control you need for a game is found on the AST tab in the client. This tab shows the AST table much like on the physical version, with block filling in as AST advances, and also shows the census, cities, advancements, and current VP for each civilization. There are also a number of controls used to update the game state; we will go over each of these.
-![AST Tab](images/AST_tab.png)
+![AST Tab](images/AST_Tab.png)
 
 # Information
 ## AST

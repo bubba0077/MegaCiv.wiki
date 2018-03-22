@@ -30,22 +30,18 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 ### 1. Tax collection
 * [Reset AST table sort to AST](AST-tab#sorting-the-table).
 ### 2. Population expansion
-* After expansion, use the "Take Census" button to take the census. This can safely be skipped for the first couple censuses until civilizations have a different population.
-    
-![Census dialog](images/Census.png)
+* After expansion, use the "Take Census" button to take the census. This can safely be skipped for the first couple censuses until civilizations have a different population.<br/>
+   ![Census dialog](images/Census.png)
 ### 3. Movement
-* Sort AST table by descending population for movement order. (The Military advance is applied correctly so those civilizations are shown at the bottom of the list.)
-    
-![Table sorted by population](images/Pop_Sort.png)
+* Sort AST table by descending population for movement order. (The Military advance is applied correctly so those civilizations are shown at the bottom of the list.)<br/>
+   ![Table sorted by population](images/Pop_Sort.png)
 ### 4. Resolve conflicts
 ### 5. City construction
-* After city construction, use the "Update Cities" button to update everyone's number of cities.
-    
-![City dialog](images/Cities.png)
+* After city construction, use the "Update Cities" button to update everyone's number of cities.<br/>
+   ![City dialog](images/Cities.png)
 ### 6. Trade card acquisition
-* Sort AST table by ascending city count. distribute trade cards in the order shown. Then each civilization gets the option to purchase additional cards in the same order.
-    
-![Table sorted by cities](images/City_Sort.png)
+* Sort AST table by ascending city count. distribute trade cards in the order shown. Then each civilization gets the option to purchase additional cards in the same order.<br/>
+   ![Table sorted by cities](images/City_Sort.png)
 ### 7. Trade
 * Set the time limit for the trade session by clicking the "Set" button next to the timer. We use a number of minutes equal to the highest city count (plus one when playing with both East and West).<br/>    
    ![Clock set dialog](images/Clock_Set.png)

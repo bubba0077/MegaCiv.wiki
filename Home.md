@@ -12,4 +12,10 @@ Using this program, you will no longer need the census track, AST chart, or cred
 * [Web server](Setting-up-a-MegaCiv-Server#Server-with-multiple-clients-with-web-server) [Optional]
 
 # Description
-This software uses a server/client model, with a server coordinating and one or more clients connecting to display and interact with the game data. The software uses Java, which (theoretically) allows it to be platform-independent (Win/Mac/Linux).
+This software uses a server/client model, with a server coordinating and one or more clients connecting to display and interact with the game data. The software uses Java, which (theoretically) allows it to be platform-independent (Win/Mac/Linux). There are three files in the release, two required and one optional:
+* [MegaCiv_Server.jar](MegaCiv_Server.jar)<br/>
+  Needed only on the computer that will serve on server.
+* [MegaCiv_Client.jnlp](MegaCiv_Client.jnlp)<br/>
+  Needed only if using the [web server method](Setting-up-a-MegaCiv-Server#server-with-multiple-clients-with-web-server), and then only on the web server.
+* [MegaCiv_Client.jar](MegaCiv_Client.jar)<br/>
+  If using a web server, only needed on the web server. Otherwise, needed on all computers that will serve as clients.

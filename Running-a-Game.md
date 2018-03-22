@@ -43,7 +43,7 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 * Sort AST table by ascending city count. distribute trade cards in the order shown. Then each civilization gets the option to purchase additional cards in the same order.<br/>
    ![Table sorted by cities](images/City_Sort.png)
 ### 7. Trade
-* Set the time limit for the trade session by clicking the "Set" button next to the timer. We use a number of minutes equal to the highest city count (plus one when playing with both East and West).<br/>    
+* Set the time limit for the trade session by clicking the "Set" button next to the timer. We use a number of minutes equal to the highest city count (plus one when playing with both East and West).  
    ![Clock set dialog](images/Clock_Set.png)
 * [Optional] Switch to the Trade tab on the large display screen, which will list the frequency of trade cards in each deck<br/>    
    ![Trade tab](images/Trade.png)
@@ -64,12 +64,12 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 * Sort the AST table by descending AST-position order.
 * Each player chooses which advances they wish to purchase and enters it into the computer by clicking the "Buy" button next to their civilization.<br/>
    ![Buy button](images/Buy_Button.png)
-* The [buy dialog](Buy-Dialog) displays the base cost as well as the current cost for all advances based on all previous purchases and starting credits. Discounts when purchasing advances with Library or Anatomy are applied as well.<br/>    
-    ![Buy dialog](images/Buy_Dialog.png)
+* The [purchase dialog](Buy-Dialog) displays the base cost as well as the current cost for all advances based on all previous purchases and starting credits. Discounts when purchasing advances with Library or Anatomy are applied as well.<br/>    
+    ![Purchase dialog](images/Buy_Dialog.png)
 * If Monument or Written Record are selected, the desired credits should also be selected using the pulldown lists underneath (5 credits for each).<br/>
    ![List to choose credits](images/Buy_Writing.png)
 * Once a civilization has made a purchase, their "Buy" button will be greyed out.
-* Although this part is technically done in AST-position order, it is usually best to allow players to purchase advances simultaneously (using multiple computers, if available). If a player purchases an advance that impacts someone later in order such that they want to make a change, they can undo their purchase by right-clicking on their civilization name and choosing "Undo Purchase".<br/>
+* Although this phase is technically done in AST-position order, it is usually best to allow players to purchase advances simultaneously (using multiple computers, if available). If a player purchases an advance that impacts someone later in order such that they want to make a change (or for some other reason), they can undo their purchase by right-clicking on their civilization name and choosing "Undo Purchase".<br/>
    ![Undo buy menu option](images/Buy_Undo.png)
     
 ### 13. AST Alteration

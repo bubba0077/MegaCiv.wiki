@@ -20,13 +20,13 @@ This column displays how many cities the civilization had the last time it was u
 Clicking on the header of this column will sort by <i>number of cities</i>.
 
 ## Adv(ancements)
-This column displays the total number of technological advancements the civilization has. If you mouseover the value, a tooltip appears showing the breakdown between the tiers (1/3/6 VP).
-![Advancement tooltip](images/Advanace_Tooltip.png)
+This column displays the total number of technological advancements the civilization has. If you mouseover the value, a tooltip appears showing the breakdown between the tiers (1/3/6 VP).<br/>
+![Advancement tooltip](images/Advance_Tooltip.png)
 
 Clicking on the header of this column has no effect.
 
 ## VP (Victory Points)
-This column displays the total number of victory points the civilization currently has. If you mouseover the value, a tooltip appears showing the source of the points (AST/Advancements/Cities).
+This column displays the total number of victory points the civilization currently has. If you mouseover the value, a tooltip appears showing the source of the points (AST/Advancements/Cities).<br/>
 ![VP tooltip](images/VP_Tooltip.png)
 
 Clicking on the header of this column will sort by <i>victory points</i>.

@@ -9,7 +9,7 @@ Using this program, you will no longer need the census track, AST chart, or cred
 * 1 or more computers with [Java 8+](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * LAN and/or Internet capability [if using multiple computers]
 * Large (32"+) monitor/television connected as a display to one computer [Recommended]
-* [Web server](Setting-up-a-MegaCiv-Server#Server-with-multiple-clients-with-web-server) [Optional]
+* [Web server](Setting-up-a-MegaCiv-Server#server-with-multiple-clients-with-web-server) [Optional]
 
 # Description
 This software uses a server/client model, with a server coordinating and one or more clients connecting to display and interact with the game data. The software uses Java, which (theoretically) allows it to be platform-independent (Win/Mac/Linux).

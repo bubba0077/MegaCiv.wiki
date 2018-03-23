@@ -1,47 +1,35 @@
-* [Setting up to Run a Game](Running-a-Game#setting-up-to-run-a-game)
-* [Running a Game](Running-a-Game#running-a-game)
-    * [Start a Game](Running-a-Game#start-a-game)
-    * [Game Control by Phase](Running-a-Game#game-control-by-phase)<br/>
-      &nbsp; &nbsp; [1 Tax Collection](Running-a-Game#1-tax-collection)<br/>
-      &nbsp; &nbsp; [2 Population Expansion](Running-a-Game#2-population-expansion)<br/>
-      &nbsp; &nbsp; [3 Movement](Running-a-Game#3-movement)<br/>
-      &nbsp; &nbsp; [4 Resolve Conflicts](Running-a-Game#4-resolve-conflicts)<br/>
-      &nbsp; &nbsp; [5 City Construction](Running-a-Game#5-city-construction)<br/>
-      &nbsp; &nbsp; [6 Trade Card Acquisition](Running-a-Game#6-trade-card-acquisition)<br/>
-      &nbsp; &nbsp; [7 Trade](Running-a-Game#7-trade)<br/>
-      &nbsp; &nbsp; [8 Calamity Selection](Running-a-Game#8-calamity-selection)<br/>
-      &nbsp; &nbsp; [9 Calamity Resolution](Running-a-Game#9-calamity-resolution)<br/>
-      &nbsp; &nbsp; [10 Special Abilities](Running-a-Game#10-special-abilities)<br/>
-      &nbsp; &nbsp; [11 Remove Surplus Population](Running-a-Game#11-remove-surplus-population)<br/>
-      &nbsp; &nbsp; [12 Civilization Advances Acquisition](Running-a-Game#12-civilization-advances-acquisition)<br/>
-      &nbsp; &nbsp; [13 AST Alteration](Running-a-Game#13-ast-alteration)
-    * [Other Actions](Running-a-Game#other-actions)
-        * [Retire a Player](Running-a-Game#retire-a-player)
-        * [Fixing Problems](Running-a-Game#fixing-problems)
+* [Start a Game](Running-a-Game#start-a-game)
+* [Game Control by Phase](Running-a-Game#game-control-by-phase)<br/>
+     &nbsp; &nbsp; [1 Tax Collection](Running-a-Game#1-tax-collection)<br/>
+     &nbsp; &nbsp; [2 Population Expansion](Running-a-Game#2-population-expansion)<br/>
+     &nbsp; &nbsp; [3 Movement](Running-a-Game#3-movement)<br/>
+     &nbsp; &nbsp; [4 Resolve Conflicts](Running-a-Game#4-resolve-conflicts)<br/>
+     &nbsp; &nbsp; [5 City Construction](Running-a-Game#5-city-construction)<br/>
+     &nbsp; &nbsp; [6 Trade Card Acquisition](Running-a-Game#6-trade-card-acquisition)<br/>
+     &nbsp; &nbsp; [7 Trade](Running-a-Game#7-trade)<br/>
+     &nbsp; &nbsp; [8 Calamity Selection](Running-a-Game#8-calamity-selection)<br/>
+     &nbsp; &nbsp; [9 Calamity Resolution](Running-a-Game#9-calamity-resolution)<br/>
+     &nbsp; &nbsp; [10 Special Abilities](Running-a-Game#10-special-abilities)<br/>
+     &nbsp; &nbsp; [11 Remove Surplus Population](Running-a-Game#11-remove-surplus-population)<br/>
+     &nbsp; &nbsp; [12 Civilization Advances Acquisition](Running-a-Game#12-civilization-advances-acquisition)<br/>
+     &nbsp; &nbsp; [13 AST Alteration](Running-a-Game#13-ast-alteration)
+* [Other Actions](Running-a-Game#other-actions)
+    * [Retire a Player](Running-a-Game#retire-a-player)
+    * [Fixing Problems](Running-a-Game#fixing-problems)
+    * [Save Game](Running-a-Game#save-game)
+    * [Load Game](Running-a-Game#load-game)
 
-# Setting Up to Run a Game
-While the MegaCiv software is flexible, the recommended configuration is to have one "main" client computer with at least two displays, one of which is a big-screen display located where everyone can see it during play. The main computer will be used for updating status information (census, city count, etc.) and coordinating phases by displaying the order via sorting the AST. Additional computers primarily serve as additional locations for players to purchase technological advancements during the acquisition phase, and can also be used by players to inquire about game status (requirements, advancements owned, etc.).
-
-When you login for the first time on a computer, you will be asked to provide a user name. Currently this is used by the server log to explain which client sent which commands, but otherwise is of no importance.
-
-# Running a Game
 ## Start a Game
-1. In the "Game" menu, choose "New Game"
-
+1. In the "Game" menu, choose "New Game"<br/>
    ![New Game Menu](images/New_Game_Menu.png)
-
-2. Select the settings for this game:
-
-   ![New Game Dialog](images/New_Game_Dialog.png)
-
+2. Select the settings for this game:<br/>
+   ![New Game Dialog](images/New_Game_Dialog.png)<br/>
     * Number of civilizations
     * Region (if 9 civilizations or fewer, West or East)
-    * Difficulty (Basic or Expert)
-  
+    * Difficulty (Basic or Expert)  
    If you want to play with a custom set of civilizations, you can toggle the "Custom Setup" button and choose specific civilizations. Otherwise, you will use the standard civilizations for the player count and region.
    
    If you choose a player count that usually uses starting credits (5, 6, and 12), the game will default to using them. If you wish to not use them, you can uncheck the necessary checkbox.
-
 3. Enter player names next to the civilizations.
 4. If you want to randomize player assignments, the "Randomize Players" button will shuffle the players.
 
@@ -109,5 +97,13 @@ If a player needs to leave the game early, you can remove the player from the li
 There are a couple of mechanisms to correct a civilization's data if there is an error:
 * The current round advance purchases can be undone by right-clicking on the civilization and choosing "Undo Purchase" [this mechanism is mentioned above].
 * For more serious problems, right-click on the civilization and choosing "Edit". This will bring up an edit dialog where nearly everything about a civilization can be altered.<br/>   
-   ![Edit menu option](images/Edit_Menu.png)<br/>   
+   ![Edit menu option](images/Edit_Menu.png)<br/>
    ![Edit dialog](images/Edit_Dialog.png)
+
+### Save Game
+The current game state can be saved by using the Game menu and selecting "Save Game". This will bring up a file chooser dialog to specify the location for the save. All of the game data will be stored in the specified file in JSON format (human readable, if you feel so inclined).<br/>
+
+Note that this only saves the data the program is tracking. If you wish to put the game away and pick it up later, you will also need to record the board state separately, keep player trade cards separate (bag with tokens), and preserve the order of the trade stacks.
+
+### Load Game
+A previously saved game can be loaded using the Game menu and selecting "Load Game". This will load the saved game state to the server. Note: this will overwrite any currently running game.

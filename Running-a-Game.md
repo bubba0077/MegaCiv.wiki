@@ -48,19 +48,19 @@ When you login for the first time on a computer, you will be asked to provide a 
 Once you are satisfied with all of the game settings, hit OK and the game will start.
 
 ## Game Control by Phase
-### 1. Tax collection
+### 1. Tax Collection
 * [Reset AST table sort to AST](AST-tab#sorting-the-table).
-### 2. Population expansion
+### 2. Population Expansion
 * After expansion, use the "Take Census" button to take the census. This can safely be skipped for the first couple censuses until civilizations have a different population.<br/>
    ![Census dialog](images/Census.png)
 ### 3. Movement
 * Sort AST table by descending population for movement order. (The Military advance is applied correctly so those civilizations are shown at the bottom of the list.)<br/>
    ![Table sorted by population](images/Pop_Sort.png)
-### 4. Resolve conflicts
-### 5. City construction
+### 4. Resolve Conflicts
+### 5. City Construction
 * After city construction, use the "Update Cities" button to update everyone's number of cities.<br/>
    ![City dialog](images/Cities.png)
-### 6. Trade card acquisition
+### 6. Trade Card Acquisition
 * Sort AST table by ascending city count. distribute trade cards in the order shown. Then each civilization gets the option to purchase additional cards in the same order.<br/>
    ![Table sorted by cities](images/City_Sort.png)
 ### 7. Trade
@@ -79,7 +79,7 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 * If you switched the large display to the Trade tab, switch it back to the AST table.
 * Sort AST table by AST-position if multiple civilizations have special abilities to use.<br/>    
 ![Table sorted by AST position](images/AST_Position_Sort.png)
-### 11. Remove surplus population
+### 11. Remove Surplus Population
 * After city support is checked, use the "Update Cities" button to update everyone's number of cities.
 ### 12. Civilization Advances Acquisition
 * Sort the AST table by descending AST-position order.
@@ -91,22 +91,21 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
    ![List to choose credits](images/Buy_Writing.png)
 * Once a civilization has made a purchase, their "Buy" button will be greyed out.
 * Although this phase is technically done in AST-position order, it is usually best to allow players to purchase advances simultaneously (using multiple computers, if available). If a player purchases an advance that impacts someone later in order such that they want to make a change (or for some other reason), they can undo their purchase by right-clicking on their civilization name and choosing "Undo Purchase".<br/>
-   ![Undo buy menu option](images/Buy_Undo.png)
-    
+   ![Undo buy menu option](images/Buy_Undo.png)    
 ### 13. AST Alteration
 * Click the "Advance AST" button. This will display the requirements to advance for each civilization. Based on the current advances and city count (which we updated after (11)), civilizations eligible to advance will automatically be checked. Click OK to confirm and advance the AST, increment turn counter, and reset the Buy buttons. If playing the "Advanced" AST table, a "regress" button will also be shown and be checked if applicable.<br/>
    ![Advance AST dialog](images/Advance.png)
 * Late in the game, you may want to briefly sort by Victory Points so everyone has an idea of who is winning and where they stand.<br/>
    ![Table sorted by VP](images/VP_Sort.png)
 
-## Other actions
-### Retire a player
+## Other Actions
+### Retire a Player
 If a player needs to leave the game early, you can remove the player from the list by clicking the Game menu and choosing "Retire a Player". This will permanently remove the player and cannot be undone.<br/>
 ![Retire menu](images/Retire_Menu.png)<br/>
 ![Retire dialog](images/Retire_Dialog.png)<br/>
 ![Retire confirmation dialog](images/Retire_Confirm.png)
 
-### Fixing problems
+### Fixing Problems
 There are a couple of mechanisms to correct a civilization's data if there is an error:
 * The current round advance purchases can be undone by right-clicking on the civilization and choosing "Undo Purchase" [this mechanism is mentioned above].
 * For more serious problems, right-click on the civilization and choosing "Edit". This will bring up an edit dialog where nearly everything about a civilization can be altered.<br/>   

@@ -1,19 +1,19 @@
 * [Setting up to Run a Game](Running-a-Game#setting-up-to-run-a-game)
 * [Running a Game](Running-a-Game#running-a-game)
     * [Start a Game](Running-a-Game#start-a-game)
-    * [Game Control by Phase](Running-a-Game#game-control-by-phase)
-      &nbsp; &nbsp; [1 Tax Collection](Running-a-Game#1-tax-collection)
-      &nbsp; &nbsp; [2 Population Expansion](Running-a-Game#2-population-expansion)
-      &nbsp; &nbsp; [3 Movement](Running-a-Game#3-movement)
-      &nbsp; &nbsp; [4 Resolve Conflicts](Running-a-Game#4-resolve-conflicts)
-      &nbsp; &nbsp; [5 City Construction](Running-a-Game#5-city-construction)
-      &nbsp; &nbsp; [6 Trade Card Acquisition](Running-a-Game#6-trade-card-acquisition)
-      &nbsp; &nbsp; [7 Trade](Running-a-Game#7- Trade)
-      &nbsp; &nbsp; [8 Calamity Selection](Running-a-Game#8-calamity-selection)
-      &nbsp; &nbsp; [9 Calamity Resolution](Running-a-Game#9-calamity-resolution)
-      &nbsp; &nbsp; [10 Special Abilities](Running-a-Game#10-special-abilities)
-      &nbsp; &nbsp; [11 Remove Surplus Population](Running-a-Game#11-remove-surplus-population)
-      &nbsp; &nbsp; [12 Civilization Advances Acquisition](Running-a-Game#12-civilization-advances-acquisition)
+    * [Game Control by Phase](Running-a-Game#game-control-by-phase)<br/>
+      &nbsp; &nbsp; [1 Tax Collection](Running-a-Game#1-tax-collection)<br/>
+      &nbsp; &nbsp; [2 Population Expansion](Running-a-Game#2-population-expansion)<br/>
+      &nbsp; &nbsp; [3 Movement](Running-a-Game#3-movement)<br/>
+      &nbsp; &nbsp; [4 Resolve Conflicts](Running-a-Game#4-resolve-conflicts)<br/>
+      &nbsp; &nbsp; [5 City Construction](Running-a-Game#5-city-construction)<br/>
+      &nbsp; &nbsp; [6 Trade Card Acquisition](Running-a-Game#6-trade-card-acquisition)<br/>
+      &nbsp; &nbsp; [7 Trade](Running-a-Game#7- Trade)<br/>
+      &nbsp; &nbsp; [8 Calamity Selection](Running-a-Game#8-calamity-selection)<br/>
+      &nbsp; &nbsp; [9 Calamity Resolution](Running-a-Game#9-calamity-resolution)<br/>
+      &nbsp; &nbsp; [10 Special Abilities](Running-a-Game#10-special-abilities)<br/>
+      &nbsp; &nbsp; [11 Remove Surplus Population](Running-a-Game#11-remove-surplus-population)<br/>
+      &nbsp; &nbsp; [12 Civilization Advances Acquisition](Running-a-Game#12-civilization-advances-acquisition)<br/>
       &nbsp; &nbsp; [13 AST Alteration](Running-a-Game#13-ast-alteration)
     * [Other Actions](Running-a-Game#other-actions)
         * [Retire a Player](Running-a-Game#retire-a-player)

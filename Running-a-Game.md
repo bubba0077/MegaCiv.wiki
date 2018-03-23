@@ -8,7 +8,7 @@
       &nbsp; &nbsp; [4 Resolve Conflicts](Running-a-Game#4-resolve-conflicts)<br/>
       &nbsp; &nbsp; [5 City Construction](Running-a-Game#5-city-construction)<br/>
       &nbsp; &nbsp; [6 Trade Card Acquisition](Running-a-Game#6-trade-card-acquisition)<br/>
-      &nbsp; &nbsp; [7 Trade](Running-a-Game#7-Trade)<br/>
+      &nbsp; &nbsp; [7 Trade](Running-a-Game#7-trade)<br/>
       &nbsp; &nbsp; [8 Calamity Selection](Running-a-Game#8-calamity-selection)<br/>
       &nbsp; &nbsp; [9 Calamity Resolution](Running-a-Game#9-calamity-resolution)<br/>
       &nbsp; &nbsp; [10 Special Abilities](Running-a-Game#10-special-abilities)<br/>

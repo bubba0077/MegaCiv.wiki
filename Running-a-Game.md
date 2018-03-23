@@ -46,7 +46,7 @@ Once you are satisfied with all of the game settings, hit OK and the game will s
 * Set the time limit for the trade session by clicking the "Set" button next to the timer. We use a number of minutes equal to the highest city count (plus one when playing with both East and West).  
    ![Clock set dialog](images/Clock_Set.png)
 * [Optional] Switch to the Trade tab on the large display screen, which will list the frequency of trade cards in each deck<br/>    
-   ![Trade tab](images/Trade.png)
+   ![Trade tab](images/Trade_Tab.png)
 * When everyone is ready, click the "Run" button to start the timer. Timer will give a warning beep with one minute remaining, 15 seconds, and each second from 5 to 1.<br/>
    ![Clock](images/Clock_Run.png)
 ### 8. Calamity Selection

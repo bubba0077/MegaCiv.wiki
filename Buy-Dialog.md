@@ -14,14 +14,14 @@ The top row of the purchase dialog shows the civilization and allows you to sort
 ![Advancement list of purchase dialog](images/Buy_Dialog_Advancements.png)
 The bulk of the purchase dialog is where advancements for purchase are chosen. Each has two costs displayed: the current cost and the base cost. The advancement type icons are also shown. Advancements that have already been purchased will have no cost and the checkbox will be disabled. If you mouse-over any technology, a popup displaying the full card will appear.<br/>
 ![Advancement tooltip](images/Buy_Dialog_Advancements_Tooltip.png)<br/>
-The total cost of the purchase will be calculated and appear on the (#Buy-Button). The VP to be gained is displayed next to the buy button.
+The total cost of the purchase will be calculated and appear on the [Buy Button](Buy-Dialog#Buy-Button). The VP to be gained is displayed next to the buy button.
 
 ## Additional Credits from Monument and Written Record
 If the player is purchasing Monument and/or Written Record, the drop-down selectors will become active, allowing the player to select which advancement types to receive credits for. Each choice is worth 5 credits of the chosen type.
 ![Additional credit drop-down selectors](images/Buy_Dialog_Additional_Credits.png)
 
 ## Shopping Assistant
-![Shopping Assistant](images/Buy_Dialog_Shopping_Assistant.png)
+![Shopping Assistant](images/Buy_Dialog_Shopping_Assistant.png)<br/>
 The shopping assistant is an optional feature that can make purchasing even easier. It is only activated if the Budget is set to greater than zero.
 * If the "Disable Overbudget" box is checked, all advancements that cost more than your budget will be disabled, making it clearer to see what you can afford.
    ![Shopping assistant disabling over-budget advancements](images/Buy_Dialog_Shopping_Assistant_Disabled.png)

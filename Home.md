@@ -13,9 +13,19 @@ Using this program, you will no longer need the census track, AST chart, or cred
 
 # Description
 This software uses a server/client model, with a server coordinating and one or more clients connecting to display and interact with the game data. The software uses Java, which (theoretically) allows it to be platform-independent (Win/Mac/Linux). There are three files in the release, two required and one optional:
-* [MegaCiv_Server.jar](MegaCiv_Server.jar)<br/>
+* [MegaCiv-Server.jar](MegaCiv-Server.jar)<br/>
   Needed only on the computer that will server on server.
-* [MegaCiv_Client.jnlp](MegaCiv_Client.jnlp)<br/>
+* [MegaCiv-Client.jnlp](MegaCiv-Client.jnlp)<br/>
   Needed only if using the [web server method](Setting-up-a-MegaCiv-Server#server-with-multiple-clients-with-web-server), and then only on the web server.
-* [MegaCiv_Client.jar](MegaCiv_Client.jar)<br/>
+* [MegaCiv-Client.jar](MegaCiv-Client.jar)<br/>
   If using a web server, only needed on the web server. Otherwise, needed on all computers that will serve as clients.
+  
+# Licenses
+Except as restricted by the original rights holders, all original software here is released under the GNU GPL 3.0. Anyone who makes improvements is encouraged to contribute back to this project via a pull request.
+
+Glassfish included under [CDDL 1.1 and GPL 2.0](https://javaee.github.io/glassfish/LICENSE)
+Apache Commons, Jackson API, and Google Guava included under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
+Tyrus project included under [CDDL 1.1](https://github.com/tyrus-project/tyrus/blob/master/LICENSE.txt)
+JSoup included under [MIT license](https://jsoup.org/license)
+JFreeChart included under [GPL 2.1](http://www.jfree.org/lgpl.php)
+Audio files provided by Mike Koenig under [CC Attribution License 3.0](https://creativecommons.org/licenses/by/3.0/us/)

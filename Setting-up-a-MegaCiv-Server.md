@@ -15,10 +15,10 @@ The steps you need to set this up depend on whether you are accepting clients fr
 You will need to distribute the MegaCiv_Client.jar file to all computers that will be used as clients.
 
 ### Local network only
-If you are only accepting local network connections, you will need to use your local IP as the hostname. If your computer has a firewall, you will need to also make sure it accepts connections on the chosen port.
+If you are only accepting local network connections, you will need to use your local IP as the hostname. If your computer has a firewall, you will need to also make sure it accepts TCP connections on the chosen port. Additionally, you will need to allow UDP connections on port 123 for time synchronization.
 
 ### Via the World Wide Web
-If you are accepting connections from the WWW, you will need to use your external IP (e.g. 100.15.136.1) or domain name (e.g. www.example.com) as your hostname. You can obtain your external IP by [searching google for "What is my IP address?"](https://www.google.com/search?q=what+is+my+ip+address). If you are using network address translation (where you have multiple devices sharing one external IP, which is most residential service), you will also need to make sure your modem or router forwards the specified port to the computer running the server. Additionally, if you computer has a firewall, you will need to also make sure it accepts connections on the chosen port.
+If you are accepting connections from the WWW, you will need to use your external IP (e.g. 100.15.136.1) or domain name (e.g. www.example.com) as your hostname. You can obtain your external IP by [searching google for "What is my IP address?"](https://www.google.com/search?q=what+is+my+ip+address). If you are using network address translation (where you have multiple devices sharing one external IP, which is most residential service), you will also need to make sure your modem or router forwards the specified port to the computer running the server. If you computer has a firewall, you will need to also make sure it accepts connections on the chosen port. Additionally, you will need to allow UDP connections on port 123 for time synchronization.
 
 ## Server with multiple clients with web server
 This method takes a the most setup up front, but is most flexible and easiest for clients.

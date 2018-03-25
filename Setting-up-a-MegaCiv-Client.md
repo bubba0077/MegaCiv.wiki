@@ -7,12 +7,12 @@ Because the application is self-signed, you will need to add the server to your 
 
 ![Java Security Dialog](images/Java_Security_Warning.png)
 
-If the server has not established a web server, each client will need to download MegaCiv_Client.jar. The jar can then be run one of two ways.
+If the server has not established a web server, each client will need to download MegaCiv-Client.jar. The jar can then be run one of two ways.
 
 First, you can run it from a command line/console directly:
-> java -jar MegaCiv_Client.jar
+> java -jar MegaCiv-Client.jar
 
 (java needs to be in your PATH)
 
-Alternatively, if jar files are registered to java, you can simply double-click MegaCiv_Client.jar to run the jar. If you use this method (or fail to provide them on the command line), a dialog will open to set the hostname and port number.
+Alternatively, if jar files are registered to java, you can simply double-click MegaCiv-Client.jar to run the jar. If you use this method (or fail to provide them on the command line), a dialog will open to set the hostname and port number.
 

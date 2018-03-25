@@ -21,7 +21,7 @@ This software uses a server/client model, with a server coordinating and one or 
   Needed only if using the [web server method](Setting-up-a-MegaCiv-Server#server-with-multiple-clients-with-web-server), and then only on the web server.
   
 # Licenses
-Except as restricted by the original rights holders, all original software here is released under the GNU GPL 3.0. Anyone who makes improvements is encouraged to contribute back to this project via a pull request.
+Except as restricted by the original rights holders, all original software here is released under the [GNU GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html). Anyone who makes improvements is encouraged to contribute back to this project via a pull request.
 
 Glassfish included under [CDDL 1.1 and GPL 2.0](https://javaee.github.io/glassfish/LICENSE)<br/>
 Apache Commons, Jackson API, and Google Guava included under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)<br/>

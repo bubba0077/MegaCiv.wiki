@@ -20,6 +20,8 @@
     * [Load Game](Running-a-Game#load-game)
 
 ## Start a Game
+Once you have a [server running](Setting-up-a-MegaCiv-Server#running-the-megaciv-server) and at least one client [running and connected](Setting-up-a-MegaCiv-Client#running-the-client), you are ready to start a game.
+
 1. In the "Game" menu, choose "New Game"<br/>
    ![New Game Menu](images/New_Game_Menu.png)
 2. Select the settings for this game:<br/>

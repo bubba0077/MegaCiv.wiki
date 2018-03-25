@@ -12,7 +12,7 @@ This method does not take any additional setup, since you are not accepting conn
 ## Server with multiple clients without web server
 The steps you need to set this up depend on whether you are accepting clients from a local network or the world wide web.
 
-You will need to distribute the MegaCiv_Client.jar file to all computers that will be used as clients.
+You will need to distribute the MegaCiv-Client.jar file to all computers that will be used as clients.
 
 ### Local network only
 If you are only accepting local network connections, you will need to use your local IP as the hostname. If your computer has a firewall, you will need to also make sure it accepts TCP connections on the chosen port. Additionally, you will need to allow UDP connections on port 123 for time synchronization.
@@ -25,15 +25,15 @@ This method takes a the most setup up front, but is most flexible and easiest fo
 
 First you will need to install and run (or already be running) a web server (e.g., Apache). I will not provide instructions here, but the internet has plenty of guides for setting up a personal web server.
 
-Second, place the MegaCiv\_Client.jar and MegaCiv\_Client.jnlp in a directory named megaciv in your web server html directory.
+Second, place the MegaCiv-Client.jar and MegaCiv-Client.jnlp in a directory named megaciv in your web server html directory.
 
 Third, determine your hostname and forward ports in the same manner as [Server with multiple clients without web server](#server-with-multiple-clients-without-web-server)
 
-Fourth, edit the MegaCiv\_Client.jnlp, replacing 'www.example.com' with your hostname and '1099' with your port number (if different).
+Fourth, edit the MegaCiv-Client.jnlp, replacing 'www.example.com' with your hostname and '1099' with your port number (if different).
 
 # Running the MegaCiv Server
 There are two methods to run the server. First, you can run it from a command line/console directly:
-> java -jar MegaCiv_Server.jar <hostname> <port>
+> java -jar MegaCiv-Server.jar <hostname> <port>
 
 (java needs to be in your PATH)
 

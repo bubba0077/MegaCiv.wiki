@@ -1,4 +1,4 @@
-#Running the Client
+# Running the Client
 There are two methods to run the client, depending on how the server is set up.
 
 If the server has established a web server and WebStart (jnlp) file, each client can download and run the WebStart file hosted on the server. This will automatically download (if necessary) and run the client with the necessary settings. 

@@ -15,7 +15,7 @@ Tabs can be reorganized by dragging them to the desired position. All of the tab
 ## Closing Tabs
 Undesired tabs can be closed by right-clicking on the tab. This will give the option to either close the tab, or close all OTHER tabs.
 
-If you close the last tab in a window or move it to another window, that window will close. If you close the last window, the client will exit. 
+If you close the last tab in a window or move it to another window, that window will close. If you close the last window, the client will exit.
 
 # Game Menu Commands
 ## Change User Name

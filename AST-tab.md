@@ -70,7 +70,7 @@ The same timer appears on the [Trade tab](Trade-Tab)
 Opens the [purchase dialog](Buy-Dialog.md) for the civilization to purchase technologies. Once a civilization has submitted a purchase for this turn, their button will be inactive.
 ## Context Menu (6)
 Right-clicking on any civilization name opens up a context menu offering additional, lesser-used commands.
-![Civilization context menu](images/Context_Menu.png)
+![Civilization context menu](images/Buy_Undo.png)
 ### View
 Switches active tab to this civilization's [information tab](Civilization-Information-Tab) (opens the tab, if necessary).
 ### Edit

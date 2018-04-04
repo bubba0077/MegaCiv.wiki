@@ -32,8 +32,10 @@ Once you have a [server running](Setting-up-a-MegaCiv-Server#running-the-megaciv
    If you want to play with a custom set of civilizations, you can toggle the "Custom Setup" button and choose specific civilizations. Otherwise, you will use the standard civilizations for the player count and region.
    
    If you choose a player count that usually uses starting credits (5, 6, and 12), the game will default to using them. If you wish to not use them, you can uncheck the necessary checkbox.
-3. Enter player names next to the civilizations.
-4. If you want to randomize player assignments, the "Randomize Players" button will shuffle the players.
+3. Enter player names next to the civilizations.<br/>
+   ![New Game Dialog with Names](images/New_Game_Dialog_Names.png)
+4. If you want to randomize player assignments, the "Randomize Players" button will shuffle the players.<br/>
+   ![New Game Dialog randomized](images/New_Game_Dialog_Randomized.png)
 
 Once you are satisfied with all of the game settings, hit OK and the game will start.
 

@@ -12,7 +12,7 @@ This method does not take any additional setup, since you are not accepting conn
 ## Server with multiple clients without web server
 The steps you need to set this up depend on whether you are accepting clients from a local network or the world wide web.
 
-You will need to distribute the MegaCiv-Client.jar file to all computers that will be used as clients.
+You will need to distribute the [MegaCiv-Client.jar](https://github.com/bubba0077/MegaCiv/releases) file to all computers that will be used as clients.
 
 ### Local network only
 If you are only accepting local network connections, you will need to use your local IP as the hostname. If your computer has a firewall, you will need to also make sure it accepts TCP connections on the chosen port. Additionally, you will need to allow UDP connections on port 123 for time synchronization.
@@ -25,7 +25,7 @@ This method takes a the most setup up front, but is most flexible and easiest fo
 
 First you will need to install and run (or already be running) a web server (e.g., Apache). I will not provide instructions here, but the internet has plenty of guides for setting up a personal web server.
 
-Second, place the MegaCiv-Client.jar and MegaCiv-Client.jnlp in a directory named megaciv in your web server html directory.
+Second, place the [MegaCiv-Client.jar](https://github.com/bubba0077/MegaCiv/releases) and [MegaCiv-Client.jnlp](https://github.com/bubba0077/MegaCiv/releases) in a directory named megaciv in your web server html directory.
 
 Third, determine your hostname and forward ports in the same manner as [Server with multiple clients without web server](#server-with-multiple-clients-without-web-server)
 

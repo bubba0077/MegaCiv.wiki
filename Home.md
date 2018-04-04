@@ -12,12 +12,14 @@ Using this program, you will no longer need the census track, AST chart, or cred
 * [Web server](Setting-up-a-MegaCiv-Server#Server-with-multiple-clients-with-web-server) [Optional]
 
 # Description
+[Latest release](https://github.com/bubba0077/MegaCiv/releases)
+
 This software uses a server/client model, with a server coordinating and one or more clients connecting to display and interact with the game data. The software uses Java, which (theoretically) allows it to be platform-independent (Win/Mac/Linux). There are three files in the release, two required and one optional:
-* [MegaCiv-Server.jar](https://github.com/bubba0077/MegaCiv/releases/latest/MegaCiv-Server.jar)<br/>
+* [MegaCiv-Server.jar](https://github.com/bubba0077/MegaCiv/releases)<br/>
   Needed only on the computer that will server on server.
-* [MegaCiv-Client.jar](https://github.com/bubba0077/MegaCiv/releases/latest/MegaCiv-Client.jar)<br/>
+* [MegaCiv-Client.jar](https://github.com/bubba0077/MegaCiv/releases)<br/>
   If using a web server, only needed on the web server. Otherwise, needed on all computers that will serve as clients.
-* [MegaCiv-Client.jnlp](https://github.com/bubba0077/MegaCiv/releases/latest/MegaCiv-Client.jnlp)<br/>
+* [MegaCiv-Client.jnlp](https://github.com/bubba0077/MegaCiv/releases)<br/>
   Needed only if using the [web server method](Setting-up-a-MegaCiv-Server#server-with-multiple-clients-with-web-server), and then only on the web server.
 
 While the GUI is highly functional for the most part, it's basic looking and isn't fully scalable. My Java training is nearly 20 years old and never included much emphasis on GUI design. I've brought myself up to speed on most modern Java aspects, but I still have trouble effectively using layout managers. If anyone with better Java GUI skills than I wants to contribute, I'd be grateful.

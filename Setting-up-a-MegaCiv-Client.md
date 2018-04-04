@@ -2,7 +2,7 @@
 There are two methods to run the client, depending on how the server is set up.
 
 ## Running the Client without a Web Server
-If the server has not established a web server, each client will need to download MegaCiv-Client.jar. The jar can then be run one of two ways.
+If the server has not established a web server, each client will need to download [MegaCiv-Client.jar](https://github.com/bubba0077/MegaCiv/releases). The jar can then be run one of two ways.
 
 First, you can run it from a command line/console directly (the java executable needs to be in your PATH):
 > java -jar MegaCiv-Client.jar ws://<hostname>:<port>

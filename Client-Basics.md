@@ -7,7 +7,7 @@ When you login for the first time on a computer, you will be asked to provide a 
 
 # Managing Tabs
 ## New Tabs
-One of each tab is created automatically whenever a new game is loaded, but you can create new tabs by clicking the ![Green Plus](images/green_plus.png) to the right of the other tabs. This will open a new tab dialog that will allow you to select the tab to create. "Add All" will add one of each tab that isn't already open in the current window.
+One of each tab is created automatically whenever a new game is loaded, but you can create new tabs by clicking the ![Green Plus](images/plus.png) to the right of the other tabs. This will open a new tab dialog that will allow you to select the tab to create. "Add All" will add one of each tab that isn't already open in the current window.
 
 ## Moving Tabs
 Tabs can be reorganized by dragging them to the desired position. All of the tabs in the client are also "tearable": they can be dragged out of the frame to create a new window. This is especially useful if you use two displays, such as on the recommended "primary computer". The primary computer would have two windows, one showing the AST tab maximized on the big-screen display that is resorted as necessary, and a second "working" window where the coordinator enters data. (Though this isn't necessary; any computer with a client could be connected to the big-screen.)

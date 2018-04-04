@@ -19,7 +19,9 @@ This software uses a server/client model, with a server coordinating and one or 
   If using a web server, only needed on the web server. Otherwise, needed on all computers that will serve as clients.
 * [MegaCiv-Client.jnlp](MegaCiv-Client.jnlp)<br/>
   Needed only if using the [web server method](Setting-up-a-MegaCiv-Server#server-with-multiple-clients-with-web-server), and then only on the web server.
-  
+
+While the GUI is highly functional for the most part, it's basic looking and isn't fully scalable. My Java training is nearly 20 years old and never included much emphasis on GUI design. I've brought myself up to speed on most modern Java aspects, but I still have trouble effectively using layout managers. If anyone with better Java GUI skills than I wants to contribute, I'd be grateful.
+
 # Licenses
 Except as restricted by the original rights holders, all original software here is released under the [GNU GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html). Anyone who makes improvements is encouraged to contribute back to this project via a pull request.
 
